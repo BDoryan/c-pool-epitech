@@ -1,0 +1,4 @@
+total 4
+0 -rw-rw-r-- 1 doryan doryan  0 Dec 21 00:11 result.txt
+0 -rw-rw-r-- 1 doryan doryan  0 Dec 21 00:04 test01
+4 -rwxr-xr-x 1 doryan doryan 42 Dec 21 00:06 test02
